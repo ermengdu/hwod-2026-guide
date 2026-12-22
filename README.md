@@ -1,7 +1,7 @@
-# 2026 华为 OD 机考新题库刷题指南（204 题全考点图谱 + 力扣 Hot100 对照）
+# 2026 华为 OD 机考新题库刷题指南（210 题全考点图谱 + 力扣 Hot100 对照）
 
 > **数据来源与在线评测平台**：[CodeSeeking 华为 OD 在线题库](https://www.codeseeking.com/?from=github)  
-> **题库规模**：截至 **2026-12-13** 考期，共收录 **204 道 2026 真题**（100 分题 136 道 + 200 分题 68 道），按 **21 个算法考点** 分组，为 **131 道真题** 映射了力扣 Hot100 关联原题，每周随新考期同步更新。
+> **题库规模**：截至 **2026-12-20** 考期，共收录 **210 道 2026 真题**（100 分题 140 道 + 200 分题 70 道），按 **21 个算法考点** 分组，为 **135 道真题** 映射了力扣 Hot100 关联原题，每周随新考期同步更新。
 
 [下载 Excel 版刷题指南](2026新题库考试题分析.xlsx) · [CSDN 真题拆解专栏](https://blog.csdn.net/be_Newcode/category_13224229.html) · [官网 21 考点目录](https://www.codeseeking.com/guide/?from=github) · [Hot100 对照表](https://www.codeseeking.com/guide/hot100.html?from=github)
 
@@ -20,44 +20,44 @@
 | **题面与样例自测** | 全站题面与样例自测**免费开放** | 同左，全站自由查看与自测 |
 | **全量评测（20 组测试点）** | **每日最多 5 题、累计最多 50 题**（同题可重复提交），抢先题可免费试刷 1 道 | **不限题数**全量评测 + 解锁**新题抢先全量评测** |
 | **高质量四语言题解** | **考期 8 周前**的历史真题题解**免费阅读** | 解锁按最新考期划定的**近 8 周**四语言题解（含坑点与多语言代码） |
-| **AI 智能错题分析** | **每日免费 1 次**，精准定位错误代码行与改法 | **不设每日次数上限** |
+| **AI 智能错题分析** | **每日免费 3 次**，精准定位错误代码行与改法 | **不设每日次数上限** |
 | **失败测试点对拍** | 显示基础评测状态（AC / WA / TLE / RE） | 解锁失败测试点**输入 / 期望输出 / 实际输出**详细对拍 |
 
-> 完整口径说明：全站题面与样例自测免费开放；普通用户免费全量评测（20 组测试点）每日最多 5 题、累计最多 50 题（同题可重复提交），抢先题可免费试刷 1 道，考期 8 周前的历史真题题解免费阅读，每日免费 1 次 AI 错题分析。永久 VIP（支付宝开通，一次开通永久有效）：解锁不限题数的全量评测、新题抢先全量评测、按最新考期划定的近 8 周四语言题解、不设每日次数上限的 AI 错题分析，以及失败测试点输入/期望/实际输出对拍。
+> 完整口径说明：全站题面与样例自测免费开放；普通用户免费全量评测（20 组测试点）每日最多 5 题、累计最多 50 题（同题可重复提交），抢先题可免费试刷 1 道，8 周前的历史题解免费阅读，每日免费 3 次 AI 错题分析。永久 VIP（支付宝开通，一次开通永久有效）：解锁不限题数的全量评测、新题抢先全量评测、近 8 周四语言题解、不设每日次数上限的 AI 错题分析，以及失败测试点输入/期望/实际输出对拍。
 
-## 2026 华为 OD 机考考点分布统计（204 题）
+## 2026 华为 OD 机考考点分布统计（210 题）
 
 结合题量和备考顺序划分为 **P0（高频基石）→ P1（重点拉分）→ P2（中频专题）→ P3（专项补齐）**，建议按专题顺序集中刷题：
 
 | 考点分类 | 真题数 | 100 分题 | 200 分题 | 占比 | 备考优先级 | 关联 Hot100 题数 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 模拟 | 25 | 23 | 2 | 12.3% | P0 核心高频 | 10 |
-| 数组和字符串 | 22 | 21 | 1 | 10.8% | P0 核心高频 | 7 |
-| 位运算和数学 | 17 | 12 | 5 | 8.3% | P0 核心高频 | 6 |
-| 哈希表 | 15 | 13 | 2 | 7.4% | P0 核心高频 | 12 |
-| 滑动窗口和双指针 | 16 | 14 | 2 | 7.8% | P0 核心高频 | 16 |
-| 图 | 13 | 4 | 9 | 6.4% | P1 重点必刷 | 10 |
-| 排序算法 | 14 | 13 | 1 | 6.9% | P1 重点必刷 | 6 |
-| 普通树 | 11 | 4 | 7 | 5.4% | P1 重点必刷 | 10 |
-| 队列与栈 | 8 | 7 | 1 | 3.9% | P1 重点必刷 | 7 |
-| 递归和分治 | 9 | 4 | 5 | 4.4% | P1 重点必刷 | 7 |
-| 前缀和 | 7 | 5 | 2 | 3.4% | P2 中频专题 | 5 |
+| 模拟 | 26 | 23 | 3 | 12.4% | P0 核心高频 | 11 |
+| 数组和字符串 | 23 | 22 | 1 | 11.0% | P0 核心高频 | 7 |
+| 位运算和数学 | 17 | 12 | 5 | 8.1% | P0 核心高频 | 6 |
+| 哈希表 | 15 | 13 | 2 | 7.1% | P0 核心高频 | 12 |
+| 滑动窗口和双指针 | 17 | 15 | 2 | 8.1% | P0 核心高频 | 17 |
+| 图 | 13 | 4 | 9 | 6.2% | P1 重点必刷 | 10 |
+| 排序算法 | 14 | 13 | 1 | 6.7% | P1 重点必刷 | 6 |
+| 普通树 | 11 | 4 | 7 | 5.2% | P1 重点必刷 | 10 |
+| 队列与栈 | 8 | 7 | 1 | 3.8% | P1 重点必刷 | 7 |
+| 递归和分治 | 9 | 4 | 5 | 4.3% | P1 重点必刷 | 7 |
+| 前缀和 | 8 | 6 | 2 | 3.8% | P2 中频专题 | 6 |
 | 状压、计数 & 数位问题 | 6 | 0 | 6 | 2.9% | P2 中频专题 | 1 |
-| 广度优先搜索 | 5 | 1 | 4 | 2.5% | P2 中频专题 | 5 |
-| 二分查找 | 6 | 2 | 4 | 2.9% | P2 中频专题 | 1 |
-| 线性 & 区间问题 | 5 | 2 | 3 | 2.5% | P2 中频专题 | 5 |
-| 贪心算法 | 5 | 5 | 0 | 2.5% | P3 专项补齐 | 4 |
-| 深度优先搜索 | 5 | 2 | 3 | 2.5% | P3 专项补齐 | 5 |
-| 动态规划基础模型 | 9 | 1 | 8 | 4.4% | P3 专项补齐 | 8 |
+| 广度优先搜索 | 6 | 2 | 4 | 2.9% | P2 中频专题 | 6 |
+| 二分查找 | 7 | 2 | 5 | 3.3% | P2 中频专题 | 1 |
+| 线性 & 区间问题 | 5 | 2 | 3 | 2.4% | P2 中频专题 | 5 |
+| 贪心算法 | 5 | 5 | 0 | 2.4% | P3 专项补齐 | 4 |
+| 深度优先搜索 | 5 | 2 | 3 | 2.4% | P3 专项补齐 | 5 |
+| 动态规划基础模型 | 9 | 1 | 8 | 4.3% | P3 专项补齐 | 8 |
 | 链表 | 2 | 2 | 0 | 1.0% | P3 专项补齐 | 2 |
 | 堆 | 2 | 1 | 1 | 1.0% | P3 专项补齐 | 2 |
 | 树形、图上、概率 & 博弈问题 | 2 | 0 | 2 | 1.0% | P3 专项补齐 | 2 |
-| **合计** | **204** | **136** | **68** | **100%** | — | **131** |
+| **合计** | **210** | **140** | **70** | **100%** | — | **135** |
 
 ## 高效备考路线建议
 
-1. **先打通 P0 核心专题（95 题，占比 46.6%）**：优先攻克「模拟（25）」、「数组和字符串（22）」、「位运算和数学（17）」、「哈希表（15）」、「滑动窗口和双指针（16）」，其中 100 分基础题占比高，是机考保底拿满的关键。
-2. **再突破 P1 重点拉分专题（55 题，占比 27.0%）**：集中刷「图（13）」、「排序算法（14）」、「普通树（11）」、「队列与栈（8）」、「递归和分治（9）」，其中图、普通树、递归分治包含大量 200 分题。
+1. **先打通 P0 核心专题（98 题，占比 46.7%）**：优先攻克「模拟（26）」、「数组和字符串（23）」、「位运算和数学（17）」、「哈希表（15）」、「滑动窗口和双指针（17）」，其中 100 分基础题占比高，是机考保底拿满的关键。
+2. **再突破 P1 重点拉分专题（55 题，占比 26.2%）**：集中刷「图（13）」、「排序算法（14）」、「普通树（11）」、「队列与栈（8）」、「递归和分治（9）」，其中图、普通树、递归分治包含大量 200 分题。
 3. **利用“Hot100 + 同类题”联动刷法**：遇到卡壳的 OD 真题，先做表格对应的力扣 Hot100 原题巩固模板，再顺着“站内同类题”连刷 2~3 道巩固手感。
 
 ---
@@ -66,10 +66,11 @@
 
 > 组内按最新考期降序排列。点击题目名称可前往 CodeSeeking 在线练题（支持题面查看、样例自测与免费全量评测额度），已核实的公开题解见「CSDN 题解」列。
 
-### 数组和字符串（22 题）
+### 数组和字符串（23 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [有效脉冲信号统计](https://www.codeseeking.com/problem/OD_1270?from=github) | 12-16 | 100分 | — | — |  |
 | [矩阵中最大的同元素矩形面积](https://www.codeseeking.com/problem/OD_1248?from=github) | 11-18 | 200分 | [AI推理任务并行额度最大值](https://www.codeseeking.com/problem/OD_1217?from=github) / [物流仓库货物调配优化](https://www.codeseeking.com/problem/OD_1082?from=github) | [柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171081443) |
 | [整理学生编号](https://www.codeseeking.com/problem/OD_1218?from=github) | 11-01 | 100分 | [简单 URL 路径提取器](https://www.codeseeking.com/problem/OD_1205?from=github) / [字符串分组求和](https://www.codeseeking.com/problem/OD_1204?from=github) | [字母异位词分组](https://leetcode.cn/problems/group-anagrams/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/170700375) |
 | [字符串分组求和](https://www.codeseeking.com/problem/OD_1204?from=github) | 09-20 | 100分 | [整理学生编号](https://www.codeseeking.com/problem/OD_1218?from=github) | — |  |
@@ -118,7 +119,7 @@
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | [装维任务调度](https://www.codeseeking.com/problem/OD_1269?from=github) | 12-13 | 200分 | [代码检视排班](https://www.codeseeking.com/problem/OD_1259?from=github) / [库存补货优先级排序](https://www.codeseeking.com/problem/OD_1240?from=github) | — |  |
-| [设备ID区间合并](https://www.codeseeking.com/problem/OD_1264?from=github) | 12-09 | 100分 | [管线同类区段归并](https://www.codeseeking.com/problem/OD_1237?from=github) / [智能广播合并台号](https://www.codeseeking.com/problem/OD_1166?from=github) | [合并区间](https://leetcode.cn/problems/merge-intervals/description/) | [查看题解](https://blog.csdn.net/be_Newcode/article/details/172192902) |
+| [设备ID区间合并](https://www.codeseeking.com/problem/OD_1264?from=github) | 12-09 | 100分 | [管线同类区段归并](https://www.codeseeking.com/problem/OD_1237?from=github) / [智能广播合并台号](https://www.codeseeking.com/problem/OD_1166?from=github) / [免打扰时段合并统计](https://www.codeseeking.com/problem/OD_1275?from=github) | [合并区间](https://leetcode.cn/problems/merge-intervals/description/) | [查看题解](https://blog.csdn.net/be_Newcode/article/details/172192902) |
 | [代码检视排班](https://www.codeseeking.com/problem/OD_1259?from=github) | 12-02 | 100分 | [优化充电桩调度算法](https://www.codeseeking.com/problem/OD_1104?from=github) | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/171802208) |
 | [近邻向量检索](https://www.codeseeking.com/problem/OD_1243?from=github) | 11-15 | 100分 | [分辨率排序](https://www.codeseeking.com/problem/OD_1070?from=github) / [库存补货优先级排序](https://www.codeseeking.com/problem/OD_1240?from=github) | [前 K 个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/description/) |  |
 | [管线同类区段归并](https://www.codeseeking.com/problem/OD_1237?from=github) | 11-11 | 100分 | [螳螂领地争霸](https://www.codeseeking.com/problem/OD_1190?from=github) / [智能广播合并台号](https://www.codeseeking.com/problem/OD_1166?from=github) / [设备ID区间合并](https://www.codeseeking.com/problem/OD_1264?from=github) | [合并区间](https://leetcode.cn/problems/merge-intervals/description/) |  |
@@ -149,20 +150,22 @@
 | [抗洪救灾](https://www.codeseeking.com/problem/OD_1182?from=github) | 08-23 | 200分 | [炸弹人的雷区数量](https://www.codeseeking.com/problem/OD_1158?from=github) / [路由器网络连通性检测](https://www.codeseeking.com/problem/OD_1200?from=github) | [岛屿数量](https://leetcode.cn/problems/number-of-islands/description/) |  |
 | [wifi设备网络规划](https://www.codeseeking.com/problem/OD_1071?from=github) | 04-19 | 200分 | [云服务安全策略最优选择](https://www.codeseeking.com/problem/OD_1131?from=github) / [智能家居模式调度优化](https://www.codeseeking.com/problem/OD_1176?from=github) | [N 皇后](https://leetcode.cn/problems/n-queens/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171863139) |
 
-### 广度优先搜索（5 题）
+### 广度优先搜索（6 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [园区迷宫巡检](https://www.codeseeking.com/problem/OD_1274?from=github) | 12-20 | 100分 | [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) / [迷宫相遇](https://www.codeseeking.com/problem/OD_1143?from=github) / [直捣黄龙](https://www.codeseeking.com/problem/OD_1089?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) |  |
 | [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) | 09-23 | 100分 | [直捣黄龙](https://www.codeseeking.com/problem/OD_1089?from=github) / [迷宫相遇](https://www.codeseeking.com/problem/OD_1143?from=github) / [毕业旅行](https://www.codeseeking.com/problem/OD_1149?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) |  |
 | [软件依赖树](https://www.codeseeking.com/problem/OD_1146?from=github) | 07-12 | 200分 | [项目模块依赖构建顺序规划](https://www.codeseeking.com/problem/OD_1077?from=github) / [返回所有加载的AGENTS.md文件ID列表](https://www.codeseeking.com/problem/OD_1112?from=github) | [二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/description/) |  |
-| [迷宫相遇](https://www.codeseeking.com/problem/OD_1143?from=github) | 07-08 | 200分 | [直捣黄龙](https://www.codeseeking.com/problem/OD_1089?from=github) / [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) |  |
+| [迷宫相遇](https://www.codeseeking.com/problem/OD_1143?from=github) | 07-08 | 200分 | [直捣黄龙](https://www.codeseeking.com/problem/OD_1089?from=github) / [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) / [园区迷宫巡检](https://www.codeseeking.com/problem/OD_1274?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) |  |
 | [社交网络相同爱好好友查询](https://www.codeseeking.com/problem/OD_1095?from=github) | 05-13 | 200分 | [社交网络消息转发](https://www.codeseeking.com/problem/OD_1216?from=github) / [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) |  |
 | [直捣黄龙](https://www.codeseeking.com/problem/OD_1089?from=github) | 04-08 | 200分 | [小菊的寻宝之旅](https://www.codeseeking.com/problem/OD_1208?from=github) / [迷宫相遇](https://www.codeseeking.com/problem/OD_1143?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171701337) |
 
-### 二分查找（6 题）
+### 二分查找（7 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [智能仓储监控](https://www.codeseeking.com/problem/OD_1272?from=github) | 12-16 | 200分 | [港口运输](https://www.codeseeking.com/problem/OD_1231?from=github) / [末世分配资源包](https://www.codeseeking.com/problem/OD_1173?from=github) / [园区基站节能部署规划](https://www.codeseeking.com/problem/OD_1203?from=github) | — |  |
 | [LLM模型路由请求统计](https://www.codeseeking.com/problem/OD_1268?from=github) | 12-13 | 100分 | — | [在排序数组中查找元素的第一个和最后一个位置](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/description/) |  |
 | [港口运输](https://www.codeseeking.com/problem/OD_1231?from=github) | 10-21 | 100分 | [末世分配资源包](https://www.codeseeking.com/problem/OD_1173?from=github) / [数据包分段传输的最小最大延迟](https://www.codeseeking.com/problem/OD_1128?from=github) / [园区基站节能部署规划](https://www.codeseeking.com/problem/OD_1203?from=github) | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/170963329) |
 | [坚果巧克力](https://www.codeseeking.com/problem/OD_1212?from=github) | 09-27 | 200分 | [园区基站节能部署规划](https://www.codeseeking.com/problem/OD_1203?from=github) / [相机对焦区域最优选择](https://www.codeseeking.com/problem/OD_1223?from=github) | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/171414146) |
@@ -204,24 +207,26 @@
 | [寻找孤立水站](https://www.codeseeking.com/problem/OD_1092?from=github) | 05-10 | 200分 | [社交网络消息转发](https://www.codeseeking.com/problem/OD_1216?from=github) / [图的遍历](https://www.codeseeking.com/problem/OD_1196?from=github) | [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/172160147) |
 | [项目模块依赖构建顺序规划](https://www.codeseeking.com/problem/OD_1077?from=github) | 04-26 | 200分 | [软件依赖树](https://www.codeseeking.com/problem/OD_1146?from=github) / [魔法咒语组合](https://www.codeseeking.com/problem/OD_1141?from=github) / [流水线最短总时间](https://www.codeseeking.com/problem/OD_1245?from=github) / [受限并行度的流水线调度](https://www.codeseeking.com/problem/OD_1260?from=github) | [课程表](https://leetcode.cn/problems/course-schedule/description/) / [全排列](https://leetcode.cn/problems/permutations/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171941824) |
 
-### 前缀和（7 题）
+### 前缀和（8 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [水库水位监测](https://www.codeseeking.com/problem/OD_1273?from=github) | 12-20 | 100分 | [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) / [魔法阵的能量收集](https://www.codeseeking.com/problem/OD_1110?from=github) | [和为 K 的子数组](https://leetcode.cn/problems/subarray-sum-equals-k/description/) |  |
 | [账户流水查询](https://www.codeseeking.com/problem/OD_1252?from=github) | 11-25 | 100分 | — | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/171440050) |
 | [寻找服务器组的最小差值下标](https://www.codeseeking.com/problem/OD_1234?from=github) | 11-08 | 100分 | [查找最佳充电策略](https://www.codeseeking.com/problem/OD_1168?from=github) | [除自身以外数组的乘积](https://leetcode.cn/problems/product-of-array-except-self/description/) | [查看题解](https://blog.csdn.net/be_Newcode/article/details/170420597) |
 | [相机对焦区域最优选择](https://www.codeseeking.com/problem/OD_1223?from=github) | 11-04 | 200分 | [坚果巧克力](https://www.codeseeking.com/problem/OD_1212?from=github) | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/170653677) |
 | [获取利润第K大的值](https://www.codeseeking.com/problem/OD_1219?from=github) | 11-01 | 100分 | [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) / [仓库查询](https://www.codeseeking.com/problem/OD_1183?from=github) / [货运装载顺序校验](https://www.codeseeking.com/problem/OD_1232?from=github) | [数组中的第K个最大元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/170703427) |
 | [数据中心最佳维护时间窗](https://www.codeseeking.com/problem/OD_1211?from=github) | 09-27 | 100分 | [数据中心最佳维护窗口](https://www.codeseeking.com/problem/OD_1124?from=github) / [基于上报数据的实时最大值](https://www.codeseeking.com/problem/OD_1160?from=github) / [矿区最短开采段](https://www.codeseeking.com/problem/OD_1239?from=github) | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171413665) |
-| [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) | 06-03 | 100分 | [魔法阵的能量收集](https://www.codeseeking.com/problem/OD_1110?from=github) / [获取利润第K大的值](https://www.codeseeking.com/problem/OD_1219?from=github) | [和为 K 的子数组](https://leetcode.cn/problems/subarray-sum-equals-k/description/) |  |
-| [魔法阵的能量收集](https://www.codeseeking.com/problem/OD_1110?from=github) | 05-31 | 200分 | [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) | [和为 K 的子数组](https://leetcode.cn/problems/subarray-sum-equals-k/description/) |  |
+| [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) | 06-03 | 100分 | [魔法阵的能量收集](https://www.codeseeking.com/problem/OD_1110?from=github) / [获取利润第K大的值](https://www.codeseeking.com/problem/OD_1219?from=github) / [水库水位监测](https://www.codeseeking.com/problem/OD_1273?from=github) | [和为 K 的子数组](https://leetcode.cn/problems/subarray-sum-equals-k/description/) |  |
+| [魔法阵的能量收集](https://www.codeseeking.com/problem/OD_1110?from=github) | 05-31 | 200分 | [统计盈利目标区间](https://www.codeseeking.com/problem/OD_1111?from=github) / [水库水位监测](https://www.codeseeking.com/problem/OD_1273?from=github) | [和为 K 的子数组](https://leetcode.cn/problems/subarray-sum-equals-k/description/) |  |
 
-### 滑动窗口和双指针（16 题）
+### 滑动窗口和双指针（17 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [温度采集站的最长稳定区间](https://www.codeseeking.com/problem/OD_1271?from=github) | 12-16 | 100分 | [最长稳定监控时段](https://www.codeseeking.com/problem/OD_1255?from=github) / [提交性能异常定位](https://www.codeseeking.com/problem/OD_1247?from=github) | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/description/) |  |
 | [生鲜礼盒打包](https://www.codeseeking.com/problem/OD_1267?from=github) | 12-13 | 100分 | [最长稳定监控时段](https://www.codeseeking.com/problem/OD_1255?from=github) / [基站低能耗时段统计](https://www.codeseeking.com/problem/OD_1177?from=github) / [统计能源使用时段](https://www.codeseeking.com/problem/OD_1154?from=github) | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) |  |
-| [最长稳定监控时段](https://www.codeseeking.com/problem/OD_1255?from=github) | 11-29 | 100分 | [基站低能耗时段统计](https://www.codeseeking.com/problem/OD_1177?from=github) / [矿区最短开采段](https://www.codeseeking.com/problem/OD_1239?from=github) | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171659151) |
+| [最长稳定监控时段](https://www.codeseeking.com/problem/OD_1255?from=github) | 11-29 | 100分 | [基站低能耗时段统计](https://www.codeseeking.com/problem/OD_1177?from=github) / [矿区最短开采段](https://www.codeseeking.com/problem/OD_1239?from=github) / [温度采集站的最长稳定区间](https://www.codeseeking.com/problem/OD_1271?from=github) | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171659151) |
 | [提交性能异常定位](https://www.codeseeking.com/problem/OD_1247?from=github) | 11-18 | 100分 | [矿区最短开采段](https://www.codeseeking.com/problem/OD_1239?from=github) / [快递传送带分拣](https://www.codeseeking.com/problem/OD_1241?from=github) / [数据中心最佳维护时间窗](https://www.codeseeking.com/problem/OD_1211?from=github) | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171046130) |
 | [矿区最短开采段](https://www.codeseeking.com/problem/OD_1239?from=github) | 11-11 | 200分 | [数据中心最佳维护时间窗](https://www.codeseeking.com/problem/OD_1211?from=github) / [基站低能耗时段统计](https://www.codeseeking.com/problem/OD_1177?from=github) / [快递传送带分拣](https://www.codeseeking.com/problem/OD_1241?from=github) | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/description/) |  |
 | [HTTP 访问日志峰值请求数](https://www.codeseeking.com/problem/OD_1235?from=github) | 11-08 | 100分 | [基站低能耗时段统计](https://www.codeseeking.com/problem/OD_1177?from=github) / [统计能源使用时段](https://www.codeseeking.com/problem/OD_1154?from=github) | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/170426889) |
@@ -345,10 +350,11 @@
 | [点亮战争迷雾](https://www.codeseeking.com/problem/OD_1179?from=github) | 08-19 | 200分 | [部门绩效汇总](https://www.codeseeking.com/problem/OD_1185?from=github) | [二叉树中的最大路径和](https://leetcode.cn/problems/binary-tree-maximum-path-sum/description/) |  |
 | [勇攀数字高峰](https://www.codeseeking.com/problem/OD_1086?from=github) | 04-01 | 200分 | [单词搜索计数](https://www.codeseeking.com/problem/OD_1188?from=github) / [小花的AI Workflow设计](https://www.codeseeking.com/problem/OD_1228?from=github) | [不同路径](https://leetcode.cn/problems/unique-paths/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171557082) |
 
-### 模拟（25 题）
+### 模拟（26 题）
 
 | 题目 | 考期 | 分值 | 站内同类题 | 力扣 Hot100 映射 | CSDN 题解 |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [免打扰时段合并统计](https://www.codeseeking.com/problem/OD_1275?from=github) | 12-20 | 200分 | [设备ID区间合并](https://www.codeseeking.com/problem/OD_1264?from=github) / [管线同类区段归并](https://www.codeseeking.com/problem/OD_1237?from=github) / [智能广播合并台号](https://www.codeseeking.com/problem/OD_1166?from=github) | [合并区间](https://leetcode.cn/problems/merge-intervals/description/) |  |
 | [小明养羊](https://www.codeseeking.com/problem/OD_1265?from=github) | 12-09 | 100分 | [库存补货优先级排序](https://www.codeseeking.com/problem/OD_1240?from=github) / [省超足球比赛获胜队伍计算](https://www.codeseeking.com/problem/OD_1138?from=github) | — | [查看题解](https://blog.csdn.net/be_Newcode/article/details/172192935) |
 | [Agent推理服务器空闲监控](https://www.codeseeking.com/problem/OD_1262?from=github) | 12-06 | 100分 | — | — | [查看题解](https://blog.csdn.net/be_newcode/article/details/171987158) |
 | [智能文本压缩解码](https://www.codeseeking.com/problem/OD_1249?from=github) | 11-22 | 100分 | [字符串压缩编码](https://www.codeseeking.com/problem/OD_1144?from=github) | [字符串解码](https://leetcode.cn/problems/decode-string/description/) | [查看题解](https://blog.csdn.net/be_newcode/article/details/171287499) |
@@ -380,10 +386,10 @@
 ## 常见问题解答（FAQ）
 
 ### Q1：2026 年华为 OD 机考新题库一共有多少道题？
-截至 **2026-12-13** 考期，CodeSeeking 已收录并验证 **204 道** 2026 年华为 OD 机考真题，其中 **100 分题 136 道、200 分题 68 道**，涵盖 21 个算法考点，后续新考场真题每周同步更新。
+截至 **2026-12-20** 考期，CodeSeeking 已收录并验证 **210 道** 2026 年华为 OD 机考真题，其中 **100 分题 140 道、200 分题 70 道**，涵盖 21 个算法考点，后续新考场真题每周同步更新。
 
 ### Q2：CodeSeeking 刷题需要付费吗？
-普通用户可以免费使用：全站题面与样例自测免费开放；普通用户免费全量评测（20 组测试点）每日最多 5 题、累计最多 50 题（同题可重复提交），抢先题可免费试刷 1 道，考期 8 周前的历史真题题解免费阅读，每日免费 1 次 AI 错题分析。永久 VIP（支付宝开通，一次开通永久有效）：解锁不限题数的全量评测、新题抢先全量评测、按最新考期划定的近 8 周四语言题解、不设每日次数上限的 AI 错题分析，以及失败测试点输入/期望/实际输出对拍。
+普通用户可以免费使用：全站题面与样例自测免费开放；普通用户免费全量评测（20 组测试点）每日最多 5 题、累计最多 50 题（同题可重复提交），抢先题可免费试刷 1 道，8 周前的历史题解免费阅读，每日免费 3 次 AI 错题分析。永久 VIP（支付宝开通，一次开通永久有效）：解锁不限题数的全量评测、新题抢先全量评测、近 8 周四语言题解、不设每日次数上限的 AI 错题分析，以及失败测试点输入/期望/实际输出对拍。
 
 ### Q3：支持哪些编程语言和做题模式？
 支持 **Java、C++、Python、JavaScript** 四种主流语言。题目默认采用与当前机考高度贴近的 **Core 核心代码模式**，对于需要读取复杂命令流或自定义结构的题目则提供 **ACM 模式**，并支持四语言标准解题模板与参考实现。
